@@ -1,0 +1,18 @@
+### Create User (If needed manually, though migration seeds one)
+# This endpoint doesn't exist yet, but assuming we add it or just use the seeded one.
+
+### Create Post
+POST http://127.0.0.1:3000/posts
+Content-Type: application/json
+
+{
+  "title": "Welcome to the Mesh",
+  "content": "# Neural Link Established\n\nThe sky above the port was the color of television, tuned to a dead channel.",
+  "author_id": "00000000-0000-0000-0000-000000000000"
+}
+
+### List Posts
+GET http://127.0.0.1:3000/posts
+
+### Get Post (Replace UUID with actual ID from List Posts)
+GET http://127.0.0.1:3000/posts/{{post_id}}
