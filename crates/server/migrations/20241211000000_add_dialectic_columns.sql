@@ -1,0 +1,3 @@
+ALTER TABLE posts ADD COLUMN post_type TEXT NOT NULL DEFAULT 'Article';
+ALTER TABLE posts ADD COLUMN move_type TEXT NOT NULL DEFAULT 'None';
+ALTER TABLE posts ADD COLUMN parent_id TEXT; -- Nullable UUID
